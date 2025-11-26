@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Arnon Phontavee</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+<body id="home"> 
+    
+    <header class="main-header">
+        </header>
+
+    <script>
+        // 1. รับองค์ประกอบต่างๆ
+        var modal = document.getElementById("contactModal");
+        var btn = document.querySelector(".contact-btn"); // ปุ่ม "ติดต่อ" ใน Navbar
+        var span = document.querySelector(".close-btn"); // ปุ่มปิด (X)
+
+        // 2. เมื่อผู้ใช้คลิกปุ่ม "ติดต่อ" ให้แสดง Modal
+        btn.onclick = function(e) {
+          e.preventDefault(); // ป้องกันไม่ให้ลิงก์ #contact ทำงาน
+          modal.style.display = "block";
+        }
+
+        // 3. เมื่อผู้ใช้คลิกปุ่มปิด (X) ให้ซ่อน Modal
+        span.onclick = function() {
+          modal.style.display = "none";
+        }
+
+        // 4. เมื่อผู้ใช้คลิกนอก Modal ให้ซ่อน Modal
+        window.onclick = function(event) {
+          if (event.target == modal) {
+            modal.style.display = "none";
+          }
+        }
+    </script>
+</head>
+
+<body id="home"> 
+    
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="#home" class="logo rainbow-text">Arnxn</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">หน้าหลัก</a></li>
+                <li><a href="#container1">เกี่ยวกับฉัน</a></li> 
+                <li><a href="#portfolio">ผลงาน</a></li>
+                <li><a href="#skills">ทักษะ</a></li>
+                <li><a href="#contact" class="contact-btn">ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="contactModal" class="modal">
+
+  <div class="modal-content">
+    
+    <span class="close-btn">&times;</span> 
+
+    <h2>ติดต่อฉัน</h2>
+    <p>คุณสามารถส่งอีเมลถึงฉันได้โดยตรง หรือใช้ช่องทางเหล่านี้:</p>
+    
+    <ul class="contact-list">
+        <li>📧 **Email:** arnonphontavee@gmail.com</li>
+        <li>📞 **โทร:** 095-528-4524</li>
+        <li>🔗 **LinkedIn:** [ลิงก์ไปยังโปรไฟล์ LinkedIn ของคุณ]</li>
+        </ul>
+  </div>
+</div>
+    
+    <img src="/img/animesher.com_galaxy-scenery-stars-744688.gif" class="bg-gif">
+    
+    <div class="container1" id="container1">
+        <div class="box-header">
+            <img src="/img/12d4005554a305b19f194a3c743db0e2.jpg" alt="Profile Image">
+        </div>
+        <div class="box-history">
+            <h1>Arnon Phontavee</h1>
+            <ul style="list-style-type: none;">
+                <li>ชื่อ : นายอานนท์ ผลทวี</li>
+                <li>รหัสนักศีกษา : 68048717</li>
+                <li>ชั้นปี : ปี 1</li>
+                <li>สาขาวิชา : วิทยาการคอมพิวเตอร์และนวัตกรรมการพัฒนาซอฟต์แวร์</li>
+                <li>Email : arnonphontavee@gmail.com</li>
+                <li>Tell : 095-528-4524</li>
+            </ul>
+            <div class="reward">
+                <p class="header-reward">รางวัลที่เคยได้รับ : </p>
+                <img src="/img/IMG_3321.jpg" alt="">
+                <p class="reward-detail">เป็นรางวัลชนะเลิศระดับประเทศที่ไปแข่งที่จังหวัดศรีษะเกษ และได้มีส่วนร่วมในการประดิษฐ์หุ่นยนต์ตรวจสอบความปลอดภัย"แสกนใบหน้า"</p>
+            </div>
+            <div class="fav-movie">
+                <p>หนังที่ชื่นชอบ : </p>
+                <img src="/img/interstellar.jpg" alt="">
+                <img src="/img/GranTurismoMoviePoster.jpeg" alt="">
+            </div>
+        </div>
+    </div>
+    </body>
+
+</html>
